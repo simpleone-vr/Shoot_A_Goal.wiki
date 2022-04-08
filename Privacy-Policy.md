@@ -1,64 +1,64 @@
-**<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">プライバシーポリシー</font></font>**
+**Privacy Policy**
 
-<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">SimpleOneは、ShootAGoalアプリを商用アプリとして構築しました。</font><font style="vertical-align: inherit;">このサービスはSimpleOneによって提供され、そのまま使用することを目的としています。</font></font>
+SimpleOne built the Shoot A Goal app as a Commercial app. This SERVICE is provided by SimpleOne and is intended for use as is.
 
-<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">このページは、誰かが私たちのサービスを使用することを決定した場合、個人情報の収集、使用、および開示に関する私たちのポリシーについて訪問者に通知するために使用されます。</font></font>
+This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our Service.
 
-<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">当社のサービスを使用することを選択した場合、あなたはこのポリシーに関連する情報の収集と使用に同意するものとします。</font><font style="vertical-align: inherit;">当社が収集する個人情報は、本サービスの提供および改善のために使用されます。</font><font style="vertical-align: inherit;">このプライバシーポリシーに記載されている場合を除き、お客様の情報を使用したり、他人と共有したりすることはありません。</font></font>
+If you choose to use our Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that we collect is used for providing and improving the Service. We will not use or share your information with anyone except as described in this Privacy Policy.
 
-<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">このプライバシーポリシーで使用される用語は、このプライバシーポリシーで特に定義されていない限り、ShootAGoalでアクセスできる利用規約と同じ意味を持ちます。</font></font>
+The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are accessible at Shoot A Goal unless otherwise defined in this Privacy Policy.
 
-**<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">情報の収集と使用</font></font>**
+**Information Collection and Use**
 
-<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">より良い体験のために、当社のサービスを使用している間、特定の個人情報を提供するように要求される場合があります。</font><font style="vertical-align: inherit;">私たちが要求する情報は私たちによって保持され、このプライバシーポリシーに記載されているように使用されます。</font></font>
+For a better experience, while using our Service, we may require you to provide us with certain personally identifiable information. The information that we request will be retained by us and used as described in this privacy policy.
 
-<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">アプリは、あなたを識別するために使用される情報を収集する可能性のあるサードパーティのサービスを使用します。</font></font>
+The app does use third-party services that may collect information used to identify you.
 
-<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">アプリが使用するサードパーティのサービスプロバイダーのプライバシーポリシーへのリンク</font></font>
+Link to the privacy policy of third-party service providers used by the app
 
-*   [<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">団結</font></font>](https://unity3d.com/legal/privacy-policy)
+*   [Unity](https://unity3d.com/legal/privacy-policy)
 
-**<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">ログデータ</font></font>**
+**Log Data**
 
-<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">あなたが私たちのサービスを使用するときはいつでも、アプリでエラーが発生した場合、私たちはログデータと呼ばれるあなたの電話でデータと情報を（サードパーティ製品を通じて）収集することをお知らせします。</font><font style="vertical-align: inherit;">このログデータには、デバイスのインターネットプロトコル（「IP」）アドレス、デバイス名、オペレーティングシステムのバージョン、サービスを利用する際のアプリの構成、サービスの使用日時、その他の統計情報などの情報が含まれる場合があります。 。</font></font>
+We want to inform you that whenever you use our Service, in a case of an error in the app we collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.
 
-**<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">クッキー</font></font>**
+**Cookies**
 
-<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Cookieは、匿名の一意の識別子として一般的に使用される少量のデータを含むファイルです。</font><font style="vertical-align: inherit;">これらは、アクセスしたWebサイトからブラウザに送信され、デバイスの内部メモリに保存されます。</font></font>
+Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
 
-<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">このサービスは、これらの「Cookie」を明示的に使用しません。</font><font style="vertical-align: inherit;">ただし、アプリは、情報を収集してサービスを改善するために「Cookie」を使用するサードパーティのコードとライブラリを使用する場合があります。</font><font style="vertical-align: inherit;">これらのCookieを受け入れるか拒否するかを選択し、Cookieがデバイスに送信されるタイミングを知ることができます。</font><font style="vertical-align: inherit;">当社のCookieを拒否することを選択した場合、このサービスの一部を使用できない場合があります。</font></font>
+This Service does not use these “cookies” explicitly. However, the app may use third-party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
 
-**<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">サービスプロバイダー</font></font>**
+**Service Providers**
 
-<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">以下の理由により、第三者の会社や個人を雇用する場合があります。</font></font>
+We may employ third-party companies and individuals due to the following reasons:
 
-*   <font style="vertical-align: inherit;"><font style="vertical-align: inherit;">私たちのサービスを促進するために;</font></font>
-*   <font style="vertical-align: inherit;"><font style="vertical-align: inherit;">私たちに代わってサービスを提供するため。</font></font>
-*   <font style="vertical-align: inherit;"><font style="vertical-align: inherit;">サービス関連サービスを実行するため。</font><font style="vertical-align: inherit;">また</font></font>
-*   <font style="vertical-align: inherit;"><font style="vertical-align: inherit;">私たちのサービスがどのように使用されているかを分析するのを支援するため。</font></font>
+*   To facilitate our Service;
+*   To provide the Service on our behalf;
+*   To perform Service-related services; or
+*   To assist us in analyzing how our Service is used.
 
-<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">このサービスのユーザーには、これらの第三者が個人情報にアクセスできることを通知したいと思います。</font><font style="vertical-align: inherit;">その理由は、私たちに代わって彼らに割り当てられたタスクを実行するためです。</font><font style="vertical-align: inherit;">ただし、他の目的で情報を開示または使用しない義務があります。</font></font>
+We want to inform users of this Service that these third parties have access to their Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
 
-**<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">安全</font></font>**
+**Security**
 
-<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">私たちはあなたの個人情報を私たちに提供することへのあなたの信頼を大切にします、それで私たちはそれを保護するために商業的に受け入れられる手段を使うよう努めています。</font><font style="vertical-align: inherit;">ただし、インターネットを介した送信方法や電子ストレージの方法は100％安全で信頼できるものではなく、絶対的なセキュリティを保証することはできません。</font></font>
+We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.
 
-**<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">他のサイトへのリンク</font></font>**
+**Links to Other Sites**
 
-<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">このサービスには、他のサイトへのリンクが含まれている場合があります。</font><font style="vertical-align: inherit;">サードパーティのリンクをクリックすると、そのサイトに移動します。</font><font style="vertical-align: inherit;">これらの外部サイトは当社が運営していないことに注意してください。</font><font style="vertical-align: inherit;">したがって、これらのWebサイトのプライバシーポリシーを確認することを強くお勧めします。</font><font style="vertical-align: inherit;">当社は、第三者のサイトまたはサービスのコンテンツ、プライバシーポリシー、または慣行を管理することはできず、責任を負わないものとします。</font></font>
+This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by us. Therefore, we strongly advise you to review the Privacy Policy of these websites. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
 
-**<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">子供のプライバシー</font></font>**
+**Children’s Privacy**
 
-<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">これらのサービスは、13歳未満の方には対応していません。13歳未満の子供から個人を特定できる情報を故意に収集することはありません。</font><font style="vertical-align: inherit;">13歳未満の子供から個人情報が提供されたことが判明した場合は、直ちにサーバーから削除します。</font><font style="vertical-align: inherit;">あなたが親または保護者であり、あなたの子供が私たちに個人情報を提供したことを知っている場合は、私たちが必要な行動をとることができるように私たちに連絡してください。</font></font>
+These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13 years of age. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do the necessary actions.
 
-**<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">このプライバシーポリシーの変更</font></font>**
+**Changes to This Privacy Policy**
 
-<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">当社は、プライバシーポリシーを随時更新する場合があります。</font><font style="vertical-align: inherit;">したがって、変更がないか定期的にこのページを確認することをお勧めします。</font><font style="vertical-align: inherit;">このページに新しいプライバシーポリシーを掲載することにより、変更があれば通知します。</font></font>
+We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.
 
-<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">このポリシーは2022-04-08から有効です</font></font>
+This policy is effective as of 2022-04-08
 
-**<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">お問い合わせ</font></font>**
+**Contact Us**
 
-<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">当社のプライバシーポリシーについてご質問やご提案がございましたら、simpleone.vr@gmail.comまでお気軽にお問い合わせください。</font></font>
+If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at simpleone.vr@gmail.com.
 
-<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">このプライバシーポリシーページはprivacypolicytemplate.netで作成され、</font> [<font style="vertical-align: inherit;">App</font>](https://app-privacy-policy-generator.nisrulz.com/)</font> [<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">PrivacyPolicyGenerator</font></font>](https://privacypolicytemplate.net)<font style="vertical-align: inherit;"><font style="vertical-align: inherit;">によって変更/生成されました</font></font>[](https://app-privacy-policy-generator.nisrulz.com/)
+This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
