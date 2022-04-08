@@ -1,1 +1,11 @@
-Welcome to the Shoot_A_Goal wiki!
+Shoot at the goal with a basketball!
+
+There are six different challenges and multiple difficulty levels, and once you complete a certain number you can change the effects on the ball!
+
+- Clear the game by putting all the shots on goal within a certain number of shots and within a certain amount of time.
+- Clear the game if you can shoot the ball into the goal of different sizes by the time limit. 
+- If you can shoot at the goal with a number that matches the formula displayed in front of you, you will clear the game.
+- Find the goal hidden in the panel and shoot to complete the game.
+- The game is cleared when the balls hit the cans and all of them drop to the ground.
+Or, after hitting the ball to the cans, if all the cans are put into the goal, the game is cleared.
+- Match the panels with the letters of the goal, and clear the game if all panels are erased.
