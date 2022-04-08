@@ -1,4 +1,4 @@
-<h1>Privacy Policy of simple-one</h1>
+<h1>Privacy Policy</h1>
 
 <p>simple-one operates the Shoot A Goal website, which provides the SERVICE.</p>
 
