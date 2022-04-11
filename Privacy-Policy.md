@@ -1,64 +1,68 @@
-**Privacy Policy**
+## Last Updated: April 11, 2022
 
-SimpleOne built the Shoot A Goal app as a Commercial app. This SERVICE is provided by SimpleOne and is intended for use as is.
+We set forth this Privacy Policy (this “Policy”) with regard to the handling of privacy information (“Privacy Information”) of the users (the “User(s)”) in each service and each application provided by us (the “Services”), follows.
 
-This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our Service.
+## Privacy Information
 
-If you choose to use our Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that we collect is used for providing and improving the Service. We will not use or share your information with anyone except as described in this Privacy Policy.
+Among Privacy Information, “Personal Information” means the “Personal Information” as prescribed by the Act on the Protection of Personal Information, which shall mean any information about a living individual which can be used to identify that specific individual due to its inclusion of a name, date of birth, address, telephone number, contact information or other such information.
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are accessible at Shoot A Goal unless otherwise defined in this Privacy Policy.
+Among Privacy Information, “History and Characteristic Information” means information other than “Personal Information” as set forth above, which shall mean information about services used or goods purchased by Users, date/time and method of using the Services, usage environment of the Services, application play logs, crash reports, postal code, gender, age, IP address, and location information of Users, and device identification information of Users.
 
-**Information Collection and Use**
+## Method of Collection of Privacy Information
 
-For a better experience, while using our Service, we may require you to provide us with certain personally identifiable information. The information that we request will be retained by us and used as described in this privacy policy.
+When a User uses the Services, we may obtain information such as name, gender, date of birth, address, telephone number and e-mail address of such User, and any other information provided by such User upon making inquiries. In addition, we may collect a record of transactions entered into between the User and any alliance partner or other relevant party of us (including information providers, advertisers, and websites where advertisements are placed; the “Alliance Partner(s)”) containing the User’s Personal Information and payment information from our Alliance Partners.
 
-The app does use third-party services that may collect information used to identify you.
+## Purposes for Collection and Use of Personal Information
 
-Link to the privacy policy of third-party service providers used by the app
+We collects and uses the Personal Information for the following purposes.
 
-*   [Unity](https://unity3d.com/legal/privacy-policy)
+* To provide the Services;
+* To respond to inquiries from Users(including to verify User’s identity);
+* To make announcements about maintenance or notification to Users;
+* To research and analyse the use of the Services;
+* To conduct market researches or questionnaires;
+* To reject Users who try to use the Services for any illicit or wrong purposes including;
+* Any other purposes incidental to each item above.
+## Provision of Personal Information by Third Party
+* Except for the following cases, we will not provide the Personal Information of a User to any third party without prior consent of such User, except for the case where such provision is allowed by the Act on the Protection of Personal Information or any other applicable laws or regulations:
+  * If it is necessary for protection of lives, bodies and property of others and it is difficult to obtain the consent of the User;
+  * If it is particularly necessary for enhancement of public health or promotion of sound growth of children and it is difficult to obtain the consent of the User;
+  * If we are required to cooperate with any state agencies or local governments or their commissioned agents to perform their duties pursuant to applicable laws or regulations, and such performance is likely to be precluded if the consent of the User is sought; or
+  * If the following matters are announced or published in advance:
+    * The purpose of using such Personal Information includes the provision to a third party;
+    * Items of data to be provided to a third party;
+    * Means or method of provision to a third party; and
+    * The fact that the provision of the Personal Information will be suspended by request from the User.
+* Notwithstanding the preceding Paragraph, the following cases shall not be considered to be provision of the Personal Information to a third party;
+  * Where we commission all or part of the handling of the Personal Information to others to the extent necessary for achievement of the purposes of using such information;
+  * Where the Personal Information is provided upon business transfer of us by way of merger or other similar transactions; or
+  * Where the Personal Information is shared with a certain person, if such fact as well as the items of the Personal Information to be shared, scope of users sharing the information, the name of a person responsible for the purpose of use and the management of such Personal Information are informed to the User in advance or put in a state in which the User can easily learn of.
 
-**Log Data**
+## Disclosure of the Personal Information
 
-We want to inform you that whenever you use our Service, in a case of an error in the app we collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.
+* Upon the User’s request to disclose his/her Personal Information, we shall, without delay, disclose to the User such information. However, we may not disclose all or part of the information if such disclosure falls under any of the following items and, if we have decided not to disclose, then it shall notify such fact without delay. Please note that disclosure of Personal Information incurs a handling fee of 1,000 yen per application:
+  * If it is likely to damage or harm lives, bodies, property or other rights or benefits of the User or a third party;
+  * If it is likely to significantly hinder an appropriate implementation of our business activities; or
+  * If it otherwise breaches applicable laws or regulations.
+* Notwithstanding the preceding Paragraph, any information other than the Personal Information, such as the History and Characteristic Information, shall not be disclosed in principle.
 
-**Cookies**
+## Modification and Deletion of Personal Information
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
+* Any User may, if his/her Personal Information held by us is false, request us to modify or delete such Personal Information in accordance with the procedures set forth by us.
+* When we finds it necessary to accept the request of the User under the preceding Paragraph, it shall modify or delete such Personal Information without delay and inform this to the User.
 
-This Service does not use these “cookies” explicitly. However, the app may use third-party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+## Suspension of Use, Etc. of Personal Information
 
-**Service Providers**
+* When any User requests suspension of use or deletion of the Personal Information (the “Suspension of Use, Etc.”) on the grounds that it is used beyond the scope of its purposes of use or it is obtained by fraudulent means, then we shall conduct necessary researches without delay.
+* When we find it necessary to accept the request of the User based on the results thereof, conduct the Suspension of Use, Etc. of the Personal Information and inform the User thereof.
+* Regardless of the previous paragraph Paragraph, when the Suspension of Use, Etc. of the Personal Information requires considerable expense or otherwise it is difficult to conduct the Suspension of Use, Etc., if it is possible to take alternative necessary measures to protect the rights and benefits of the User, we shall take such alternative measures.
 
-We may employ third-party companies and individuals due to the following reasons:
+## Amendment to Privacy Policy
 
-*   To facilitate our Service;
-*   To provide the Service on our behalf;
-*   To perform Service-related services; or
-*   To assist us in analyzing how our Service is used.
+We may amend the terms of this Policy without notice to Users. Unless otherwise set forth by us, amended Privacy Policy shall become effective once it is posted on this website.
 
-We want to inform users of this Service that these third parties have access to their Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+## Contact for Inquiries
 
-**Security**
+Please direct any inquiries on this Policy to the following:
 
-We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.
-
-**Links to Other Sites**
-
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by us. Therefore, we strongly advise you to review the Privacy Policy of these websites. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
-
-**Children’s Privacy**
-
-These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13 years of age. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do the necessary actions.
-
-**Changes to This Privacy Policy**
-
-We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.
-
-This policy is effective as of 2022-04-08
-
-**Contact Us**
-
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at simpleone.vr@gmail.com.
-
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+E-mail address： simpleone.vr@gmail.com
