@@ -1,4 +1,4 @@
-## Last Updated: April 11, 2022
+## Last Updated: April 14, 2022
 
 We set forth this Privacy Policy (this “Policy”) with regard to the handling of privacy information (“Privacy Information”) of the users (the “User(s)”) in each service and each application provided by us (the “Services”), follows.
 
