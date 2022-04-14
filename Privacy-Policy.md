@@ -48,7 +48,7 @@ We collects and uses the Personal Information for the following purposes.
 
 ## Modification and Deletion of Personal Information
 
-* Any User may, if his/her Personal Information held by us is false, request us to modify or delete such Personal Information in accordance with the procedures set forth by us.
+* If you believe that any personal information held by us is false, please send an email to simpleone.vr@gmail.com. Any User may request us to correct or delete such personal information in accordance with the procedures set forth by us.
 * When we finds it necessary to accept the request of the User under the preceding Paragraph, it shall modify or delete such Personal Information without delay and inform this to the User.
 
 ## Suspension of Use, Etc. of Personal Information
